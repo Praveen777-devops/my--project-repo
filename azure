@@ -1,2 +1,3 @@
-course = devops
-cloud = azure
+course = devopsecops
+cloud = azure-n-aws
+trainer = arif
